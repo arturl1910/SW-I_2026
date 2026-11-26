@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de CEP</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Consulta de CEP</h1>
+            <p>Encontre informações de um endereço pelo CEP.</p>
+        </header>
+        <form id="form-cep">
+            <label for="cep">Digite o CEP</label>
+            <div class="pesquisa">
+                <input type="text" id="cep" placeholder="00000-000" maxlength="9" inputmode="numeric" required>
+                <button type="submit">Buscar</button>
+            </div>
+        </form>
+        <p id="status" role="status"></p>
+        <section id="resultado" hidden>
+            <h2>Endereço encontrado</h2>
+            <p><strong>CEP:</strong> <span id="cep-resultado"></span></p>
+            <p><strong>Rua:</strong> <span id="rua"></span></p>
+            <p><strong>Bairro:</strong> <span id="bairro"></span></p>
+            <p><strong>Cidade:</strong> <span id="cidade"></span></p>
+            <p><strong>Estado:</strong> <span id="estado"></span></p>
+            <p><strong>DDD:</strong> <span id="ddd"></span></p>
+        </section>
+        <footer>Dados fornecidos pela API <a href="https://viacep.com.br/" target="_blank" rel="noopener noreferrer">ViaCEP</a>.</footer>
+    </main>
+</body>
+</html>
